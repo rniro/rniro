@@ -83,6 +83,14 @@ debugging, but I still read the diff and keep the rollback path.
 - **Assume a reboot.** If it does not come back by itself, it is not done.
 - **Fix the cause, not the symptom.** No "Bad Gateway" as an answer.
 
+### Outside the terminal
+
+I'm into Vocaloid and doujin music (Hatsune Miku, Kafu, and that scene), and I
+enjoy puzzle and quiz nights. I try to keep my digital life quiet: Proton for
+mail, no router port forwarding, no secrets in repos. I've also started
+building small Android apps with Jetpack Compose, sanity-checking them with
+local models on the Mac.
+
 ### What's next
 
 My personal projects mostly stay private, but I'm aiming to contribute more to
@@ -175,6 +183,13 @@ CLI 中心・エージェント活用。リファクタ、サーバー運用、�
 - **秘密情報はリポジトリに置かない** — 環境変数と `600` のファイルへ。
 - **再起動を前提にする** — 勝手に戻らないなら未完成。
 - **対症療法をしない** — 「Bad Gateway」で済ませず原因まで直す。
+
+### 趣味とこだわり
+
+Vocaloid や同人音楽（初音ミク、花譜、可不 など）をよく聴き、謎解きやクイズも好きです。
+デジタル周りは静かに保つ主義で、メールは Proton、ルーターのポートは開けず、
+秘密情報はリポジトリに置きません。最近は Jetpack Compose で小さな Android アプリも
+作り始め、Mac 上のローカル LLM で動作を確認しております。
 
 ### これからについて
 
